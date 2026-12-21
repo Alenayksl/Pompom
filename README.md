@@ -33,6 +33,17 @@ Each completed focus session helps the hand-drawn pomodoro flower grow through t
 - Account sign-out and account deletion
 - Row Level Security policies for user-owned data
 
+## About the Google Calendar Connection
+
+Pompom is a student and portfolio project, so its Google OAuth app runs in Google's **testing mode** and has not gone through Google's verification process. Only Google accounts that have been added as test users can connect their calendar. Other accounts see an **"Access blocked"** error from Google.
+
+If you would like to try the Calendar connection, open an issue in this repository and ask to be added as a test user.
+
+- Pompom requests only the `calendar.readonly` scope. It can read your upcoming events but cannot create, change, or delete anything.
+- The access token stays in your browser session and is never stored on a server.
+- You can remove Pompom's access at any time from your [Google Account permissions](https://myaccount.google.com/permissions).
+- Connecting Google Calendar is optional. The timer, notes, and tasks work without it.
+
 ## Tech Stack
 
 - [Next.js](https://nextjs.org/) 16 with the App Router
