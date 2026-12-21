@@ -63,7 +63,7 @@ export function CalendarPanel({ isClosing, onClose }: CalendarPanelProps) {
         isClosing ? "calendar-panel-exit" : "calendar-panel-enter"
       }`}
     >
-      <section className="flex h-full w-[26rem] flex-col border-r border-border-soft bg-cream-deep">
+      <section className="flex h-full w-full flex-col md:w-[26rem] md:border-r border-border-soft bg-cream-deep">
         <header className="flex items-start justify-between gap-3 border-b border-border-soft px-5 py-4">
           <div>
             <p className="text-xs font-medium uppercase tracking-[0.18em] text-soil-muted">

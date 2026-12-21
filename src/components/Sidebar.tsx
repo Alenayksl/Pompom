@@ -20,7 +20,7 @@ export function Sidebar({
   onReset,
 }: SidebarProps) {
   return (
-    <aside className="flex h-full w-80 shrink-0 flex-col gap-4 overflow-y-auto [scrollbar-color:var(--sage)_transparent] [scrollbar-width:thin] border-r border-border-soft bg-sidebar p-5">
+    <aside className="flex w-full shrink-0 flex-col gap-4 border-t border-border-soft bg-sidebar p-4 sm:p-5 md:h-full md:w-80 md:overflow-y-auto md:border-r md:border-t-0 [scrollbar-color:var(--sage)_transparent] [scrollbar-width:thin]">
       <header className="pb-1">
         <Link href="/" className="block">
           <p className="text-xs font-medium uppercase tracking-[0.18em] text-soil-muted">

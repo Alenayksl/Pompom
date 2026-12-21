@@ -85,13 +85,13 @@ function WorkspaceMain({ children }: { children: React.ReactNode }) {
 
   return (
     <FlowerProvider flowerIndex={flowerIndex}>
-      <main className="flex h-dvh w-full">
+      <main className="flex h-dvh w-full flex-col overflow-y-auto md:flex-row md:overflow-hidden">
         <Sidebar
           onFocusComplete={showNextFlower}
           onLongBreakComplete={() => setCompletedInCycle(0)}
           onReset={() => setCompletedInCycle(0)}
         />
-        <div className="flex min-w-0 flex-1 overflow-hidden">
+        <div className="order-first flex min-w-0 shrink-0 overflow-hidden md:order-none md:flex-1">
           {order.map((id) => (
             <PanelById key={id} id={id} />
           ))}

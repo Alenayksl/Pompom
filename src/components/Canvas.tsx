@@ -22,19 +22,19 @@ export function Canvas() {
         }}
       />
 
-      <header className="relative z-10 flex items-center justify-between px-8 py-5">
+      <header className="relative z-10 flex items-center justify-between px-4 py-4 sm:px-8 sm:py-5">
         <div>
           <p className="text-xs font-medium uppercase tracking-[0.18em] text-soil-muted">
             Garden
           </p>
-          <h1 className="text-lg font-semibold text-soil">
+          <h1 className="text-base font-semibold text-soil sm:text-lg">
             pomPom: The Plant-Based Pomodoro Timer
           </h1>
         </div>
       </header>
 
-      <div className="relative z-10 flex flex-1 items-center justify-center px-8 pb-8">
-        <div className="flex h-full w-full max-w-5xl items-center justify-center rounded-3xl border border-dashed border-sage bg-panel/60 backdrop-blur-[2px]">
+      <div className="relative z-10 flex flex-1 items-center justify-center px-4 pb-4 sm:px-8 sm:pb-8">
+        <div className="flex h-full min-h-72 w-full max-w-5xl items-center py-6 md:py-0 justify-center rounded-3xl border border-dashed border-sage bg-panel/60 backdrop-blur-[2px]">
           <div className="text-center">
             <Image
               key={flowerIndex}
@@ -42,7 +42,7 @@ export function Canvas() {
               alt={`Pomodoro flower at growth stage ${flowerIndex + 1}, growing during a 25-minute focus session`}
               width={256}
               height={256}
-              className="mx-auto mb-4 h-64 w-64 object-contain"
+              className="mx-auto mb-4 h-44 w-44 object-contain sm:h-64 sm:w-64"
               style={{ imageRendering: "pixelated" }}
             />
             <div

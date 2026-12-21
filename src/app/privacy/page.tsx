@@ -29,7 +29,7 @@ function Section({
 export default function PrivacyPage() {
   return (
     <main className="h-dvh overflow-y-auto bg-cream px-4 py-10">
-      <article className="mx-auto flex max-w-2xl flex-col gap-8 rounded-3xl border border-border-soft bg-panel/90 p-8 text-sm leading-relaxed text-soil">
+      <article className="mx-auto flex max-w-2xl flex-col gap-8 rounded-3xl border border-border-soft bg-panel/90 p-5 text-sm sm:p-8 leading-relaxed text-soil">
         <header>
           <Link
             href="/"

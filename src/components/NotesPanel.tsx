@@ -66,9 +66,9 @@ export function NotesPanel({ isClosing, onClose }: NotesPanelProps) {
         isClosing ? "notes-panel-exit" : "notes-panel-enter"
       }`}
     >
-      <section className="flex h-full w-[36rem] border-r border-border-soft bg-cream-deep">
+      <section className="flex h-full w-full md:w-[36rem] md:border-r border-border-soft bg-cream-deep">
         {/* File list */}
-        <aside className="flex w-44 shrink-0 flex-col border-r border-border-soft bg-sidebar">
+        <aside className="flex w-32 shrink-0 sm:w-44 flex-col border-r border-border-soft bg-sidebar">
           <div className="flex items-center justify-between gap-2 border-b border-border-soft px-3 py-3">
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-soil-muted">
               Files

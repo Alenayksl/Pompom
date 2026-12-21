@@ -42,7 +42,7 @@ export function TodoPanel({ isClosing, onClose }: TodoPanelProps) {
         isClosing ? "todo-panel-exit" : "todo-panel-enter"
       }`}
     >
-      <section className="flex h-full w-[22rem] flex-col border-r border-border-soft bg-cream-deep">
+      <section className="flex h-full w-full flex-col md:w-[22rem] md:border-r border-border-soft bg-cream-deep">
       <header className="flex items-start justify-between gap-3 border-b border-border-soft px-5 py-4">
         <button
           type="button"
@@ -121,7 +121,7 @@ export function TodoPanel({ isClosing, onClose }: TodoPanelProps) {
                   type="button"
                   onClick={() => handleDelete(task.id)}
                   disabled={isExiting}
-                  className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-soil-muted opacity-0 transition-opacity hover:bg-mist hover:text-soil group-hover:opacity-100 disabled:opacity-0"
+                  className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-soil-muted opacity-0 transition-opacity hover:bg-mist hover:text-soil group-hover:opacity-100 [@media(hover:none)]:opacity-100 disabled:opacity-0"
                   aria-label={`Delete "${task.text}"`}
                 >
                   ✕

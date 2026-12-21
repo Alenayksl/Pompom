@@ -49,7 +49,7 @@ export function DraggablePanel({ id, children }: DraggablePanelProps) {
       onDragOver={handleDragOver}
       onDragLeave={handleDragLeave}
       onDrop={handleDrop}
-      className={`relative h-full transition-[opacity,box-shadow] ${
+      className={`fixed inset-0 z-40 md:relative md:inset-auto md:z-auto md:h-full transition-[opacity,box-shadow] ${
         isDragging ? "opacity-45" : "opacity-100"
       } ${isOver ? "ring-2 ring-inset ring-sage" : ""}`}
     >
@@ -60,7 +60,7 @@ export function DraggablePanel({ id, children }: DraggablePanelProps) {
         onDragEnd={handleDragEnd}
         aria-label="Drag to reorder panel"
         title="Drag to reorder"
-        className="absolute left-1/2 top-2 z-20 flex -translate-x-1/2 cursor-grab items-center gap-0.5 rounded-full border border-border-soft bg-panel/95 px-2.5 py-1.5 text-soil-muted shadow-sm active:cursor-grabbing"
+        className="absolute left-1/2 top-2 z-20 hidden md:flex -translate-x-1/2 cursor-grab items-center gap-0.5 rounded-full border border-border-soft bg-panel/95 px-2.5 py-1.5 text-soil-muted shadow-sm active:cursor-grabbing"
       >
         <span className="h-1 w-1 rounded-full bg-soil-muted/70" />
         <span className="h-1 w-1 rounded-full bg-soil-muted/70" />
