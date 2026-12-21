@@ -69,7 +69,7 @@ export function AuthForm() {
   }
 
   return (
-    <div className="w-full max-w-md rounded-3xl border border-border-soft bg-panel/90 p-8 shadow-[0_12px_40px_rgba(92,107,82,0.08)] backdrop-blur-sm">
+    <div className="w-full max-w-md rounded-3xl border border-border-soft bg-panel/90 p-6 sm:p-8 shadow-[0_12px_40px_rgba(92,107,82,0.08)] backdrop-blur-sm">
       <div className="mb-8 text-center">
         <p className="text-xs font-medium uppercase tracking-[0.2em] text-soil-muted">
           Pompom

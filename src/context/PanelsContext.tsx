@@ -15,6 +15,13 @@ import { isCalendarConfigured } from "@/context/CalendarContext";
 const PANEL_MS = 320;
 const ORDER_KEY = "pompom-panel-order";
 const MAX_OPEN_PANELS = 2;
+const MOBILE_QUERY = "(max-width: 767.98px)";
+
+// Panels are full-screen on phones, so only one is open at a time there
+function maxOpenPanels() {
+  if (typeof window === "undefined") return MAX_OPEN_PANELS;
+  return window.matchMedia(MOBILE_QUERY).matches ? 1 : MAX_OPEN_PANELS;
+}
 
 export const PANEL_IDS = ["todo", "notes", "calendar", "pomodoro"] as const;
 
@@ -126,7 +133,7 @@ export function PanelsProvider({ children }: { children: React.ReactNode }) {
       if (closingRef.current.has(id)) return;
       if (openStackRef.current.includes(id)) return;
 
-      if (openStackRef.current.length >= MAX_OPEN_PANELS) {
+      if (openStackRef.current.length >= maxOpenPanels()) {
         // Replace the oldest open panel and take its place on screen
         const replaced = openStackRef.current[0];
         closePanel(replaced);

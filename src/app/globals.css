@@ -162,3 +162,38 @@ body {
   overflow: hidden;
   pointer-events: none;
 }
+
+/* Mobile: panels open as full-screen sheets that slide up */
+@keyframes mobile-panel-in {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes mobile-panel-out {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(100%);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .todo-panel-enter,
+  .notes-panel-enter,
+  .calendar-panel-enter {
+    width: 100%;
+    animation: mobile-panel-in 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .todo-panel-exit,
+  .notes-panel-exit,
+  .calendar-panel-exit {
+    width: 100%;
+    animation: mobile-panel-out 0.32s cubic-bezier(0.4, 0, 0.2, 1) both;
+  }
+}
